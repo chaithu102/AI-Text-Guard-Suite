@@ -2,6 +2,20 @@
 
 A comprehensive text classification and security suite that combines multiple machine learning models into a unified interface and API.
 
+## 🛑 The Problem
+
+In an era of massive unstructured data, digital platforms face three major challenges:
+
+1.  **Data Pollution**: Bots and random character sequences (Gibberish) clutter databases and disrupt analysis.
+2.  **Malicious Noise**: Unsolicited marketing and phishing (Spam) threaten user safety and experience.
+3.  **Critical Misclassification**: High-value domain-specific content (Medical) often gets lost in the noise, leading to missed opportunities or safety risks.
+
+Managing separate models for each of these tasks is complex and inefficient for both developers and moderators.
+
+## 🛠️ The Solution: AI Text Guard Suite
+
+The AI Text Guard Suite solves this by providing a multi-layered "security checkpoint" that processes any text through all three detection layers simultaneously, offering a unified score and clear action points.
+
 ## 🌟 Key Features
 
 ### 1. Guardian Dashboard (Streamlit)
@@ -44,7 +58,6 @@ A centralized `ModelManager` that ensures consistent preprocessing and inference
    ````bash
    uv add -r requirements.txt
    ```
-   ````
 
 #### 🖥️ Frontend (Guardian Dashboard)
 
@@ -68,8 +81,6 @@ uvicorn api:app --reload
 - `api.py`: FastAPI implementation.
 - `orchestrator.py`: Unified model loading and prediction logic.
 - `medical/`, `spam/`, `gibberish/`: Model and vectorizer storage folders.
-- `test_api.py`: Script to verify API functionality.
-- `test_pipeline.py`: Script to verify the unified model manager.
 
 ## 📊 Models Included
 
