@@ -1,0 +1,11 @@
+nltk
+pandas
+scikit-learn
+streamlit
+plotly
+openpyxl
+fastapi
+uvicorn
+requests
+pydantic
+numpy

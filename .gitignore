@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large Datasets
+gibberish/gibberish_data.csv
+
+spam/spam.csv
+
+medical/train.dat
+medical/HealthCareMagic-100k.json
+medical/icliniq_medical_qa_cleaned.csv
+medical/Small_talk_Intent.csv
+medical/AG_NEWS.csv
+
